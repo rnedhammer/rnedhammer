@@ -1,4 +1,4 @@
-<p align="center"><img width="750" alt="image" src="https://files.catbox.moe/mj934e.png" />
+<p align="center"><img width="750" alt="image" src="https://files.catbox.moe/55x5a5.png" />
 
 <p align="center"> ◟ ͜  ͜ ◞ ◟ ͜  ͜ ◞𓈒 ۫ ݁ ֪  ⸝⸝︶◜ ◟ ͜  ͜ ◞ ◟ ͜  ͜ ◞
 
